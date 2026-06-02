@@ -1,0 +1,7 @@
+prefix=/usr/local
+includedir=${prefix}/include
+
+Name: alpaca
+Description: Serialization library written in C++17 - Pack C++ structs into a compact byte-array without any macros or boilerplate code.
+Version: 0.2.1
+Cflags: -I${includedir}

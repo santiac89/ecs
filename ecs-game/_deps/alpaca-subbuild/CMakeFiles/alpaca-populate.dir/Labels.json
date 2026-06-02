@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/CMakeFiles/alpaca-populate"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/CMakeFiles/alpaca-populate.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/CMakeFiles/alpaca-populate-complete.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-build.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-configure.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-download.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-install.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-mkdir.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-patch.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-test.rule"
+		},
+		{
+			"file" : "/Users/scarullo/Development/entity-component-system/_deps/alpaca-subbuild/alpaca-populate-prefix/src/alpaca-populate-stamp/alpaca-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"alpaca-populate"
+		],
+		"name" : "alpaca-populate"
+	}
+}
